@@ -157,7 +157,7 @@
     "lowdb": "^1.0.0",
     "mime": "^4.1.0",
     "mqtt": "^5.14.1",
-    "protobufjs": "^8.0.0",
+    "protobufjs": "^8.6.0",
     "sha1": "^1.1.1",
     "socket.io": "^4.8.1",
     "sparkplug-payload": "^1.0.3",
